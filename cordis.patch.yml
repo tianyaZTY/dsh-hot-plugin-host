@@ -1,0 +1,5 @@
+# dsh-hot-plugin-host bundle patch：
+# 声明本包提供的插件行（热插件宿主：目录监视 + /hot-plugins 路由 + SSE）。
+- insert:
+    - id: hot-plugin-host
+      name: 'dsh-hot-plugin-host'

@@ -1,0 +1,45 @@
+{
+  "name": "dsh-client-ui-subagent-dashboard",
+  "version": "0.1.0",
+  "description": "Subagent dashboard for DeepSeek Harness Web: a right-column panel listing all subagents with live status, expandable details, background jobs, and one-click open of the child session transcript.",
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "subagent",
+    "dashboard",
+    "client-plugin"
+  ],
+  "license": "MIT",
+  "type": "module",
+  "main": "lib/index.js",
+  "files": [
+    "lib",
+    "cordis.patch.yml"
+  ],
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./package.json": "./package.json"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "inject": [
+        "@deepseek-ai/dsh-client-runtime",
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-layout",
+        "@deepseek-ai/dsh-client-ui-primitives"
+      ],
+      "platform": "web"
+    }
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/tianyaZTY/dsh-hot-plugin-host.git"
+  },
+  "dependencies": {
+    "react": "^18.2.0"
+  }
+}

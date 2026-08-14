@@ -1,0 +1,5 @@
+# dsh-client-ui-subagent-dashboard bundle patch：
+# 声明本包提供的插件行（右侧子智能体看板）。
+- insert:
+    - id: subagent-dashboard
+      name: 'dsh-client-ui-subagent-dashboard'

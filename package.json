@@ -1,0 +1,42 @@
+{
+  "name": "dsh-hot-plugin-host",
+  "version": "0.1.0",
+  "description": "Hot-plugin host for DeepSeek Harness: install/update static client plugins at runtime — drop a bundle into the hot dir, every open page loads it live, no restart.",
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "plugin",
+    "hot-reload",
+    "client-plugin"
+  ],
+  "license": "MIT",
+  "type": "module",
+  "main": "lib/index.js",
+  "files": [
+    "lib",
+    "cordis.patch.yml"
+  ],
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./package.json": "./package.json"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "inject": [
+        "@deepseek-ai/dsh-client-runtime"
+      ],
+      "platform": "web"
+    }
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/tianyaZTY/dsh-hot-plugin-host.git"
+  },
+  "dependencies": {
+    "react": "^18.2.0"
+  }
+}
